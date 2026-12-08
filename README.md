@@ -59,6 +59,7 @@
 - **[Edge Wallet](https://edge.app/)** - A user-friendly, multi-currency wallet with built-in exchange features.
 - **[Atomic Wallet](https://atomicwallet.io/)** - Supports over 500 cryptocurrencies with an integrated decentralized exchange.
 - **[Coin Wallet](https://coin.space/)** - Open-source, self-custodial wallet supporting 15+ blockchains. Runs a local node for Monero for enhanced privacy.
+- **[IMBA Wallet](https://imbawallet.com/)** - Multi-chain crypto wallet (USDT TRC-20/TON, TON, BTC) on Web and Telegram Mini App (`@imbawallet_bot`) with instant virtual Visa/Mastercard cards (Apple Pay/Google Pay), travel eSIMs, and B2B Ed25519 API/MCP.
 
 ## Privacy-Focused Wallets
 
