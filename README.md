@@ -76,6 +76,7 @@
 
 ## Mobile Wallets
 
+- **[4TEEN Wallet](https://4teen.me/app)** - A self-custody TRON wallet for iOS and Android that supports TRX and compatible TRC-20 assets, with separate signing wallets and watch-only addresses.
 - **[Trust Wallet](https://trustwallet.com/)** - A mobile wallet for iOS and Android, supporting a wide range of cryptocurrencies.
 - **[Coinbase Wallet](https://wallet.coinbase.com/)** - A self-custody wallet by Coinbase, supporting multiple cryptocurrencies and dApps.
 - **[Exodus Mobile](https://www.exodus.com/mobile/)** - The mobile version of the popular Exodus wallet, featuring a built-in exchange.
