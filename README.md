@@ -93,6 +93,7 @@
 - **[Billfodl](https://billfodl.com/)** - A durable backup tool for securely storing seed phrases.
 - **[SteelWallet](https://www.steelwallet.com/)** - A metal backup solution for storing private keys and recovery phrases.
 - **[SeedSigner](https://seedsigner.com/)** - An open-source project for creating air-gapped Bitcoin wallets using a DIY device.
+- **[XMRList Monero Restore Height Calculator](https://xmrlist.com/tools/restore-height)** - Converts a wallet creation date into a Monero (XMR) restore height, so a wallet restored from its seed only scans the blocks it needs.
 
 ## Educational Resources
 
