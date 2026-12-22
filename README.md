@@ -94,6 +94,7 @@
 - **[SteelWallet](https://www.steelwallet.com/)** - A metal backup solution for storing private keys and recovery phrases.
 - **[SeedSigner](https://seedsigner.com/)** - An open-source project for creating air-gapped Bitcoin wallets using a DIY device.
 - **[XMRList Monero Restore Height Calculator](https://xmrlist.com/tools/restore-height)** - Converts a wallet creation date into a Monero (XMR) restore height, so a wallet restored from its seed only scans the blocks it needs.
+- [TxGuard](https://github.com/idioma/txguard) - Open-source pre-sign transaction simulation, EIP-712/ERC-4337/EIP-7702 signature firewall, and Wallet Policy Guard across 10 EVM chains + Solana.
 
 ## Educational Resources
 
