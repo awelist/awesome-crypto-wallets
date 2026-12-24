@@ -81,6 +81,7 @@
 - **[Exodus Mobile](https://www.exodus.com/mobile/)** - The mobile version of the popular Exodus wallet, featuring a built-in exchange.
 - **[BlueWallet](https://bluewallet.io/)** - A mobile Bitcoin wallet with Lightning Network support.
 - **[Crypto.com Wallet](https://crypto.com/defi-wallet)** - A non-custodial mobile wallet by Crypto.com for storing and managing crypto assets.
+- **[TZUR Wallet](https://tzur.live)** - A paid, closed-source Bitcoin-only wallet for iPhone with coin control, watch-only wallets, and recovery phrases in 31 languages.
 
 ## Team Wallets
 
