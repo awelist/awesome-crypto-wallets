@@ -66,6 +66,7 @@
 - **[Samourai Wallet](https://samouraiwallet.com/)** - A mobile Bitcoin wallet focused on privacy and security, featuring CoinJoin and PayNym.
 - **[Monerujo](https://www.monerujo.io/)** - A mobile wallet for Monero (XMR) with a focus on privacy.
 - **[ZecWallet](https://www.zecwallet.co/)** - The official wallet for Zcash, supporting shielded (private) transactions.
+- **[ABD Wallet](https://www.abdwallet.com)** - Open-source, zero-signup disposable browser burner wallet across EVM chains, Bitcoin, Solana, TRON, and Sui with client-side AES-256 keys, pre-sign simulation, and GoPlus risk checks.
 
 ## Browser Extension Wallets
 
