@@ -84,6 +84,7 @@
 
 ## Team Wallets
 
+- **[Chainwall](https://chainwall.org)** - An integrated enforcement system for privileged onchain operations across treasuries, stablecoins, tokenized assets and vaults.
 - **[Fireblocks](https://www.fireblocks.com/)** - A custodial wallet designed for institutions, offering advanced security features like MPC-based key management.
 - **[Stackup](https://www.stackup.fi/)** - A crypto wallet tailored for startups, featuring team access policies and collaborative asset management tools.
 
