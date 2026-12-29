@@ -97,6 +97,7 @@
 - **[Ledger Academy](https://www.ledger.com/academy)** - Educational content on how to use hardware wallets securely.
 - **[Crypto Wallet Guide](https://www.investopedia.com/best-bitcoin-wallets-5070283)** - An overview of the best crypto wallets for different needs.
 - **[CoinDesk Learn](https://www.coindesk.com/learn/)** - Articles and tutorials on using different types of crypto wallets.
+- **[How to check and revoke token approvals](https://defitoolsguide.com/blog/how-to-check-and-revoke-token-approvals/)** - Explains what token approvals allow and how to check and revoke them with Revoke.cash, Etherscan or MetaMask.
 
 ## Community and Forums
 
